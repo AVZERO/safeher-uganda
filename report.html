@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeHer Uganda - Report Incident</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">
+        <div class="logo-icon"><i class="fas fa-shield-heart"></i></div>
+        SafeHer <span>Uganda</span>
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="emergency.html">Emergency</a>
+        <a href="report.html" class="active">Report</a>
+        <a href="tips.html">Safety Tips</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>Report an Incident</h1>
+      <p>Your voice matters. Help us make Kampala safer for everyone.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="form-container">
+        <h2>Submit a Report</h2>
+        <p class="subtitle">All submissions are confidential and secure</p>
+        <form action="#" method="post">
+          <div class="form-group">
+            <label for="name">Your Name (Optional)</label>
+            <input type="text" id="name" placeholder="Enter your name if you wish to identify yourself">
+          </div>
+          <div class="form-group">
+            <label for="incident-type">Type of Incident *</label>
+            <select id="incident-type" required>
+              <option value="">Select incident type</option>
+              <option>Street Harassment</option>
+              <option>Sexual Harassment</option>
+              <option>Sexual Assault</option>
+              <option>Stalking</option>
+              <option>Theft / Robbery</option>
+              <option>Physical Assault</option>
+              <option>Verbal Abuse</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="location">Location *</label>
+            <input type="text" id="location" placeholder="e.g., Makerere University, Kabalagala, Downtown Kampala" required>
+          </div>
+          <div class="form-group">
+            <label for="date">Date of Incident</label>
+            <input type="date" id="date">
+          </div>
+          <div class="form-group">
+            <label for="description">Description *</label>
+            <textarea id="description" placeholder="Please describe what happened, including any details that might help..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit"><i class="fas fa-paper-plane"></i> Submit Report</button>
+          <p class="form-note"><i class="fas fa-lock"></i> Your report is confidential. We will not share your personal information without consent.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background: var(--light);">
+    <div class="container">
+      <div class="section-header">
+        <h2>What Happens Next?</h2>
+        <p>Understanding the reporting process</p>
+      </div>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-icon"><i class="fas fa-check-circle"></i></div>
+          <h3>Confirmation</h3>
+          <p>You'll receive a confirmation that your report has been received</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="fas fa-user-secret"></i></div>
+          <h3>Anonymity Options</h3>
+          <p>You can choose to remain anonymous or provide contact details for follow-up</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="fas fa-handshake"></i></div>
+          <h3>Support Access</h3>
+          <p>Get connected to support services including counseling and legal aid resources</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-icon"><i class="fas fa-shield-heart"></i></div>
+            SafeHer <span>Uganda</span>
+          </div>
+          <p>Empowering women across Kampala with safety resources, emergency access, and community support.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="emergency.html">Emergency Contacts</a></li>
+            <li><a href="report.html">Report Incident</a></li>
+            <li><a href="tips.html">Safety Tips</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Emergency Numbers</h4>
+          <ul>
+            <li><a href="tel:999">999 - Police</a></li>
+            <li><a href="tel:0800199195">0800 199 195 - GBV</a></li>
+            <li><a href="tel:0800111044">0800 111 044 - Ambulance</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 SafeHer Uganda. All rights reserved.</p>
+        <p class="tagline">Built with care for women in Kampala</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
